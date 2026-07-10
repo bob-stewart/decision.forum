@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Exochain Foundation. All rights reserved.
+// Proprietary and confidential. See LICENSE.
+// SPDX-License-Identifier: LicenseRef-Exochain-Proprietary
+
 import type { NextConfig } from "next";
 
 const securityHeaders = [
@@ -15,6 +19,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  turbopack: {
+    root: process.cwd(),
+  },
   async headers() {
     return [
       {
