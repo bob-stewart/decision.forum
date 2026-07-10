@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Exochain Foundation. All rights reserved.
+// Proprietary and confidential. See LICENSE.
+// SPDX-License-Identifier: LicenseRef-Exochain-Proprietary
+
 import type { Metadata } from "next";
 import "./globals.css";
 import { Navigation } from "@/components/Navigation";

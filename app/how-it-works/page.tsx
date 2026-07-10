@@ -1,3 +1,7 @@
+// Copyright (c) 2026 Exochain Foundation. All rights reserved.
+// Proprietary and confidential. See LICENSE.
+// SPDX-License-Identifier: LicenseRef-Exochain-Proprietary
+
 import Link from "next/link";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import type { Metadata } from "next";
